@@ -1,0 +1,36 @@
+<head>
+    <title>Tic Tac Toe</title>
+    <link rel = "stylesheet" href = "home.css">
+</head>
+
+
+
+<body>
+    <div class = "board" id = "board">
+        <style>
+            body{
+                background-color: rgb(93, 139, 123);
+                }
+            
+           
+        </style>
+        <p class = "text">
+        WELCOME TO JOSEF'S TIC TAC TOE GAME
+        </p>
+        <div class = "grid">
+            <button class = "tile" id = "0" onclick="tileOne(id)"></button>
+            <button class = "tile" id = "1" onclick="tileTwo(id)"></button>
+            <button class = "tile" id = "2" onclick="tileThree(id)"></button>
+            <button class = "tile" id = "3" onclick="tileFour(id)"></button>
+            <button class = "tile" id = "4" onclick="tileFive(id)"></button>
+            <button class = "tile" id = "5" onclick="tileSix(id)"></button>
+            <button class = "tile" id = "6" onclick="tileSeven(id)"></button>
+            <button class = "tile" id = "7" onclick="tileEight(id)"> </button>
+            <button class = "tile" id = "8" onclick="tileNine(id)"></button>
+            
+        </div>
+         <button class="reset" id = "reset" onClick = "reset()">Reset</button>
+   
+        </div>
+ <script src = "game.js"></script>
+</body>

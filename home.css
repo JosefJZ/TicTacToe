@@ -1,0 +1,29 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: fit-content;
+}
+.board{
+    width:50%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.text{
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.tile{
+    background-color: rgb(192, 223, 223);
+    color:black;
+    height:100px;
+    width:100px;
+    font-size:xx-large;
+}
+.reset{
+  
+    background-color: rgb(163, 63, 101);
+    color:white;
+    height:100px;
+    width:250px;
+    font-size: x-large;
+}
